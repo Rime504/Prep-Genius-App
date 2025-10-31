@@ -1,2 +1,4 @@
 # prep-genius
- Prep-Genius-App
+Working AI tutor MVP
+
+
